@@ -16,11 +16,6 @@
 - ☕ Backend is home: **Java** and **Spring**
 - ✝️ To love Jesus, family, and to be a man after God's own heart
 
-## 🔨 What I'm building
-
-**Fintrack** is a personal finance system that imports the OFX statements banks already provide.
-It pairs a modular Spring backend with a native Android app. *In development.*
-
 ## 🧰 Tech stack
 
 | Area | Tools |
