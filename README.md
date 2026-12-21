@@ -21,7 +21,6 @@
 | Area | Tools |
 | :-- | :-- |
 | **Backend** | <img src="https://skillicons.dev/icons?i=java,spring,python" alt="Java, Spring, Python" height="44" /> |
-| **Mobile** | <img src="https://skillicons.dev/icons?i=kotlin" alt="Kotlin" height="44" /> |
 | **Data** | <img src="https://skillicons.dev/icons?i=postgresql,mysql,redis" alt="PostgreSQL, MySQL, Redis" height="44" /> |
 | **Cloud and DevOps** | <img src="https://skillicons.dev/icons?i=aws,docker" alt="AWS, Docker" height="44" /> |
 
