@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 390" width="840" height="390" role="img" aria-labelledby="t d">
+  <title id="t">Junior Oliveira, Junior Software Developer</title>
+  <desc id="d">Animated startup log introducing Junior Oliveira, a backend developer working with Java and Spring at i9 Br Group.</desc>
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .name { font-size: 58px; font-weight: 700; fill: #f0f6fc; letter-spacing: -2px; }
+    .role { font-size: 20px; fill: #8fd45c; }
+    .log { font-size: 19px; opacity: 0; animation: in .35s ease-out forwards; }
+    .info { fill: #8fd45c; font-weight: 700; }
+    .tag { fill: #8b949e; }
+    .msg { fill: #d5dde5; }
+    .cur { fill: #8fd45c; animation: blink 1.1s steps(1) infinite; }
+    .bar { transform-origin: 40px 0; animation: grow 3.6s ease-in-out both; }
+    @keyframes in { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes blink { 50% { opacity: 0; } }
+    @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+    @media (prefers-reduced-motion: reduce) { .log { opacity: 1; animation: none; } .cur, .bar { animation: none; } }
+  </style>
+  <rect x="1" y="1" width="838" height="388" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <text class="name" x="37" y="82">Junior Oliveira</text>
+  <text class="role" x="40" y="120">Junior Software Developer</text>
+  <rect x="40" y="145" width="760" height="2" fill="#30363d"/>
+  <rect class="bar" x="40" y="145" width="760" height="2" fill="#6db33f"/>
+  <text class="log" style="animation-delay:0.70s" y="196"><tspan x="40" class="info">INFO</tspan><tspan x="100" class="tag">[main]</tspan><tspan x="178" class="msg">Starting JuniorOliveira with Java and Spring</tspan></text>
+  <text class="log" style="animation-delay:1.25s" y="227"><tspan x="40" class="info">INFO</tspan><tspan x="100" class="tag">[main]</tspan><tspan x="178" class="msg">Active profile: backend</tspan></text>
+  <text class="log" style="animation-delay:1.80s" y="258"><tspan x="40" class="info">INFO</tspan><tspan x="100" class="tag">[work]</tspan><tspan x="178" class="msg">Connected to i9 Br Group</tspan></text>
+  <text class="log" style="animation-delay:2.35s" y="289"><tspan x="40" class="info">INFO</tspan><tspan x="100" class="tag">[core]</tspan><tspan x="178" class="msg">Foundation: Jesus and family</tspan></text>
+  <text class="log" style="animation-delay:2.90s" y="320"><tspan x="40" class="info">INFO</tspan><tspan x="100" class="tag">[main]</tspan><tspan x="178" class="msg">Started with 1+ years of experience</tspan></text>
+  <text class="log" style="animation-delay:3.45s" y="351"><tspan x="40" class="info">INFO</tspan><tspan x="100" class="tag">[http]</tspan><tspan x="178" class="msg">Ready for requests</tspan><tspan class="cur" dx="6">&#9608;</tspan></text>
+</svg>
